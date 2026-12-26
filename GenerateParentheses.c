@@ -1,7 +1,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
+#include <string.h> 
 
 void generate(char **result, char *buffer, int index,
               int open, int close, int n, int *returnSize)
